@@ -26,13 +26,15 @@
 
 const INTERNATIONAL_JOURNALS = [
 
-  // ── 2026 ──────────────────────────────────────────────────────
-  { year:2026,
+  // ── 2027 ──────────────────────────────────────────────────────
+  { year:2027,
     title:"Macroscopic Multimodal Hierarchy Model in Urban Public Transit Systems: A Framework with Empirical Evidence",
     authors:["Oh, Jongho", "Yeonwoo Jung", "Seungmo Kang", "Chungwon Lee", "Jinwoo Lee"],
-    venue:"Transportation Research Part C: Emerging Technologies", accepted:true,
+    venue:"Transportation Research Part C: Emerging Technologies, Vol. 195, No. 5, 106057", 
     tags:["SCI(E)"] },
-   
+     
+   // ── 2026 ──────────────────────────────────────────────────────
+
   { year:2026,
     title:"Development of LLM-based Mobility Simulation Framework with Self-calibration for On-demand Service Analysis",
     authors:["Park, Hyuncheol", "Hyun Park", "Seungmo Kang"],
