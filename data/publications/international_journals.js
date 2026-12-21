@@ -28,6 +28,12 @@ const INTERNATIONAL_JOURNALS = [
 
   // ── 2027 ──────────────────────────────────────────────────────
   { year:2027,
+    title:"Quantifying the Macroscopic Multimodal Hierarchy: Directionality and Asymmetry in Urban Public Transportation Systems",
+    authors:["Lee, Junhee", "Seungmo Kang", "Jinwoo Lee"],
+    venue:"IEEE Transactions on Intelligent Transportation Systems", accepted:true,
+    tags:["SCI(E)"] },
+
+  { year:2027,
     title:"Macroscopic Multimodal Hierarchy Model in Urban Public Transit Systems: A Framework with Empirical Evidence",
     authors:["Oh, Jongho", "Yeonwoo Jung", "Seungmo Kang", "Chungwon Lee", "Jinwoo Lee"],
     venue:"Transportation Research Part C: Emerging Technologies, Vol. 195, No. 5, 106057", 
