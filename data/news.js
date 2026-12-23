@@ -52,6 +52,18 @@
 const NEWS = [
 
   // ── 2026 ──────────────────────────────────────────────────────
+  { date:"2026.12", title:"크리스마스 Secret Santa", desc:"",
+    photos:[
+      "images/gallery/2611_시크릿산타/261223_시크릿산타_1.jpg",
+      "images/gallery/2611_시크릿산타/261223_시크릿산타_2.jpg",
+    ] },
+
+  { date:"2026.12", title:"연구실 종강회식", desc:"",
+    photos:[
+      "images/gallery/2610_종강회식/261222_종강회식_1.jpg",
+      "images/gallery/2610_종강회식/261222_종강회식_2.jpg",
+    ] },
+
   { date:"2026.10", title:"방문연구학생 Paul Lin 송별회", desc:"",
     photos:[
       "images/gallery/2609_Paul_Lin_송별회/261030_Paul_Lin_송별회_1.jpg",
